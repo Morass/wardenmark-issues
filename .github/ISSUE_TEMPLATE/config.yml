@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🎮 Wardenmark website
+    url: https://morass.github.io/wardenmark/
+    about: Game info, trailer, screenshots
+  - name: 🛒 Wardenmark on Steam
+    url: https://store.steampowered.com/app/5003530/Wardenmark/
+    about: Store page, reviews, discussions
+  - name: 💬 Discord
+    url: https://discord.gg/KTKarn46yq
+    about: Ask a question or chat with the community
