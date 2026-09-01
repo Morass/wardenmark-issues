@@ -1,20 +1,25 @@
-# Wardenmark — Bug Reports &amp; Feature Requests
+# Wardenmark — this tracker has moved
 
-Public issue tracker for [**Wardenmark**](https://morass.github.io/wardenmark/) — a fantasy survivors roguelite set in the world of Orenvalt.
+Bug reports and feature requests for **Wardenmark** now live on the shared tracker for
+every Morass game:
 
-The game's source code lives in a private repository. This repo exists only so anyone can file bug reports and feature requests without needing source access.
+### → [**github.com/Morass/morass-issues**](https://github.com/Morass/morass-issues/issues/new/choose)
 
-## File a report
-Click **[Issues → New Issue](../../issues/new/choose)** and pick a template:
-- 🐛 **Bug report** — something is broken
-- ✨ **Feature request** — propose a new spell, warden, biome, stage modifier, or QoL change
+- 🐛 [Report a bug in Wardenmark](https://github.com/Morass/morass-issues/issues/new?template=bug_report.yml&game=Wardenmark)
+- ✨ [Suggest a feature for Wardenmark](https://github.com/Morass/morass-issues/issues/new?template=feature_request.yml&game=Wardenmark)
+- 📋 [Everything already filed for Wardenmark](https://github.com/Morass/morass-issues/issues?q=is%3Aissue+label%3A%22game%3A+Wardenmark%22)
 
-## Before filing
-1. **Search existing issues** — your report may already exist; upvote (👍 reaction) instead of duplicating.
-2. **Include game version** — visible in the bottom-right of the main menu.
-3. **Include reproduction steps** — what you did, what you expected, what happened.
+## Why
+
+Four games had three separate issue repos between them, and a reporter had no way to
+know which one their game lived in. The shared tracker asks *which game* as the first
+question on the form instead. Links like the ones above prefill that answer.
+
+This repo is kept rather than deleted because links to it are already printed in
+places we do not control. Nothing was lost in the move: it had never received an issue.
 
 ## Useful links
-- 🎮 [Game site](https://morass.github.io/wardenmark/)
-- 🛒 [Steam store page](https://store.steampowered.com/app/5003530/Wardenmark/)
+
+- 🎮 [Wardenmark](https://morass.github.io/wardenmark/)
+- 🎮 [Morass Games](https://morass.github.io/)
 - 💬 [Discord](https://discord.gg/KTKarn46yq)
